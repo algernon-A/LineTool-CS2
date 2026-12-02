@@ -1,6 +1,6 @@
 
 ### 1.2.4
-- Compatibility with game version 1.6.5.
+- Compatibility with game version 1.7.
 
 ### 1.2.3
 - Suppress debugging logging by default.
