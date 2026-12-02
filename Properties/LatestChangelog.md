@@ -1,1 +1,1 @@
-- Suppress debugging logging by default.
+- Compatibility with game version 1.7.
