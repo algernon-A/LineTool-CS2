@@ -173,10 +173,16 @@ namespace LineTool
                 // Always show if the tool is active.
                 return true;
             }
-            else if (_toolSystem.activeTool is ObjectToolSystem objectToolSystem && objectToolSystem.prefab is not BuildingPrefab)
+
+            if (_toolSystem.activeTool is ObjectToolSystem objectToolSystem)
             {
-                // Ignoring buildings.
-                return true;
+                ObjectPrefab toolPrefab = objectToolSystem.prefab;
+
+                // Show if a prefab is selected and is not an unsupported type (i.e. it's not an asset stamp or building).
+                if (toolPrefab is not null && toolPrefab is not AssetStampPrefab && toolPrefab is not BuildingPrefab)
+                {
+                    return true;
+                }
             }
 
             // If we got here, it's not supported; don't show the row.
