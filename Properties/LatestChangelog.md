@@ -1,1 +1,1 @@
-- Compatibility with game version 1.7.
+- Don't show the mode selector when an asset stamp prefab is selected (fixes UI conflict with Mert's Toolbox - thanks to Flashbond for identifying the issue).

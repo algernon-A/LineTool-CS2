@@ -1,3 +1,5 @@
+### 1.2.5
+- Don't show the mode selector when an asset stamp prefab is selected (fixes UI conflict with Mert's Toolbox - thanks to Flashbond for identifying the issue).
 
 ### 1.2.4
 - Compatibility with game version 1.7.
